@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Endless Technologies — Soluções em Tecnologia</title>
-  <meta name="description" content="Endless Technologies — desenvolvimento de software, automação, cloud e design para transformar negócios digitais." />
+  <title>Endless Technologies - Soluções em Tecnologia</title>
+  <meta name="description" content="Endless Technologies - desenvolvimento de software, automação, cloud, infraestrutura e segurança eletrônica para empresas." />
   <link rel="icon" type="image/png" href="images/endless.png" />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -12,665 +12,437 @@
   <script src="https://kit.fontawesome.com/26bbdc42b4.js" crossorigin="anonymous"></script>
   <script src="https://cdn.lordicon.com/lordicon.js"></script>
   <link rel="stylesheet" href="./css/style.css" />
- 
 </head>
 
 <body>
-
-  <!-- ───────────────────────── NAVBAR ───────────────────────── -->
   <header x-data="{ open: false }" class="border-b border-white/10 bg-[#050508]/95">
-
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="flex items-center justify-between h-[70px]">
-
-      <!-- Logo -->
-      <a href="#home" class="flex items-center gap-3">
-        <div class="relative">
-          <img src="./images/endless.png" alt="Endless logo"
-            class="h-10 w-10 rounded-lg object-cover" />
-          <div class="absolute inset-0 rounded-lg border border-white/10"></div>
-        </div>
-
-        <div>
-          <div class="text-[15px] font-bold text-white-100 tracking-tight">
-            Endless Technologies
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="flex items-center justify-between h-[70px]">
+        <a href="#home" class="flex items-center gap-3">
+          <div class="relative">
+            <img src="./images/endless.png" alt="Endless logo" class="h-10 w-10 rounded-lg object-cover" />
+            <div class="absolute inset-0 rounded-lg border border-white/10"></div>
           </div>
-          <div class="text-[10px] text-white-500 tracking-widest font-mono">
-            DIGITAL · CLOUD · AUTOMATION
+          <div>
+            <div class="text-[15px] font-bold text-slate-100 tracking-tight">Endless Technologies</div>
+            <div class="text-[10px] text-slate-500 tracking-widest font-mono">DIGITAL · CLOUD · AUTOMAÇÃO</div>
           </div>
-        </div>
-      </a>
-
-      <!-- Desktop Menu -->
-      <nav class="hidden lg:flex items-center gap-8 text-sm text-white-400">
-        <a href="#solutions" class="hover:text-white-200 transition">Soluções</a>
-        <a href="#products" class="hover:text-white-200 transition">Projetos</a>
-        <a href="#vendas" class="hover:text-white-200 transition">Equipamentos</a>
-        <a href="#contact" class="hover:text-white-200 transition">Contato</a>
-
-        <a href="#contact"
-          class="ml-2 bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2 rounded-md text-xs font-medium flex items-center gap-2 transition">
-          Solicitar Proposta
-          <i class="fas fa-arrow-right text-[11px]"></i>
         </a>
-      </nav>
 
-      <!-- Mobile Button -->
-      <button
-        @click="open = !open"
-        class="lg:hidden bg-white/5 border border-white/10 rounded-md p-2 text-white-400 hover:text-white transition"
-      >
-        <svg x-show="!open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
+        <nav class="hidden lg:flex items-center gap-8 text-sm text-slate-400">
+          <a href="#solutions" class="hover:text-slate-100 transition">Soluções</a>
+          <a href="#products" class="hover:text-slate-100 transition">Projetos</a>
+          <a href="#clients" class="hover:text-slate-100 transition">Clientes</a>
+          <a href="#vendas" class="hover:text-slate-100 transition">Equipamentos</a>
+          <a href="#contact" class="hover:text-slate-100 transition">Contato</a>
+          <a href="#contact" class="ml-2 bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2 rounded-md text-xs font-medium flex items-center gap-2 transition">
+            Solicitar proposta
+            <i class="fas fa-arrow-right text-[11px]"></i>
+          </a>
+        </nav>
 
-        <svg x-show="open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            d="M6 18L18 6M6 6l12 12"/>
-        </svg>
-      </button>
-
+        <button @click="open = !open" class="lg:hidden bg-white/5 border border-white/10 rounded-md p-2 text-slate-400 hover:text-white transition" aria-label="Abrir menu">
+          <svg x-show="!open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg x-show="open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
     </div>
-  </div>
 
-  <!-- Mobile Menu -->
-  <div
-    x-show="open"
-    x-transition
-    class="lg:hidden border-t border-white/10 bg-[#050508]"
-  >
-    <div class="flex flex-col p-4 gap-2 text-sm text-white-400">
-
-      <a href="#solutions" @click="open=false"
-        class="px-3 py-2 rounded-md hover:bg-white/5 transition">
-        Soluções
-      </a>
-
-      <a href="#products" @click="open=false"
-        class="px-3 py-2 rounded-md hover:bg-white/5 transition">
-        Projetos
-      </a>
-
-      <a href="#vendas" @click="open=false"
-        class="px-3 py-2 rounded-md hover:bg-white/5 transition">
-        Equipamentos
-      </a>
-
-      <a href="#contact" @click="open=false"
-        class="px-3 py-2 rounded-md hover:bg-white/5 transition">
-        Contato
-      </a>
-
-      <a href="#contact" @click="open=false"
-        class="mt-2 bg-indigo-600 hover:bg-indigo-500 text-white py-2 rounded-md text-center text-sm font-medium transition">
-        Solicitar Proposta
-      </a>
-
+    <div x-show="open" x-transition class="lg:hidden border-t border-white/10 bg-[#050508]">
+      <div class="flex flex-col p-4 gap-2 text-sm text-slate-400">
+        <a href="#solutions" @click="open=false" class="px-3 py-2 rounded-md hover:bg-white/5 transition">Soluções</a>
+        <a href="#products" @click="open=false" class="px-3 py-2 rounded-md hover:bg-white/5 transition">Projetos</a>
+        <a href="#clients" @click="open=false" class="px-3 py-2 rounded-md hover:bg-white/5 transition">Clientes</a>
+        <a href="#vendas" @click="open=false" class="px-3 py-2 rounded-md hover:bg-white/5 transition">Equipamentos</a>
+        <a href="#contact" @click="open=false" class="px-3 py-2 rounded-md hover:bg-white/5 transition">Contato</a>
+        <a href="#contact" @click="open=false" class="mt-2 bg-indigo-600 hover:bg-indigo-500 text-white py-2 rounded-md text-center text-sm font-medium transition">Solicitar proposta</a>
+      </div>
     </div>
-  </div>
-
-</header>
+  </header>
 
   <main id="home" class="relative z-10">
+    <section class="relative overflow-hidden py-20 lg:py-24">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
 
-  <section class="relative overflow-hidden py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="grid gap-12 items-center lg:grid-cols-2">
+          <div class="max-w-xl">
+            <div class="pill mb-6">Empresas · Startups · Pequenos Negócios</div>
 
-    <!-- ORBS (mantidos pois são visuais custom) -->
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
+            <h1 class="text-4xl lg:text-5xl font-bold leading-tight tracking-tight text-slate-50 mt-4">
+              Tecnologia bem feita para<br>
+              <span class="gradient-text">operações que não podem parar.</span>
+            </h1>
 
+            <p class="mt-5 text-base text-slate-400 leading-relaxed max-w-md">
+              Desenvolvimento, infraestrutura, automação e segurança eletrônica com acompanhamento próximo, documentação clara e suporte para o dia a dia da sua empresa.
+            </p>
+
+            <div class="flex flex-wrap gap-3 mt-8">
+              <a href="#solutions" class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-3 rounded-md text-sm font-medium flex items-center gap-2 transition">
+                Nossas soluções
+                <i class="fas fa-arrow-right text-xs"></i>
+              </a>
+              <a href="#contact" class="border border-white/10 text-slate-300 hover:bg-white/5 px-5 py-3 rounded-md text-sm transition">
+                Fale com um consultor
+              </a>
+            </div>
+
+            <div class="flex flex-wrap gap-6 mt-10 pt-8 border-t border-white/10 text-sm text-slate-500">
+              <div class="flex items-center gap-2">
+                <div class="w-1.5 h-1.5 rounded-full bg-green-400 shadow-[0_0_8px_#4ade80]"></div>
+                <span class="font-mono text-xs">Suporte consultivo</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <div class="w-1.5 h-1.5 rounded-full bg-indigo-400 shadow-[0_0_8px_#818cf8]"></div>
+                <span class="font-mono text-xs">Segurança aplicada</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <div class="w-1.5 h-1.5 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee]"></div>
+                <span class="font-mono text-xs">Infraestrutura estável</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div class="relative z-10 bg-[#0a0a0f] border border-white/10 rounded-xl overflow-hidden shadow-xl professional-panel">
+              <div class="flex items-center gap-2 px-4 py-2 border-b border-white/5">
+                <div class="w-2.5 h-2.5 rounded-full bg-red-400"></div>
+                <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
+                <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
+                <span class="ml-2 text-[11px] text-slate-500 font-mono">operação Endless</span>
+              </div>
+
+              <div class="p-5 text-sm text-slate-300">
+                <div class="flex items-start justify-between gap-6">
+                  <div>
+                    <p class="text-[11px] uppercase tracking-widest text-slate-500 font-mono">Entrega técnica</p>
+                    <h2 class="mt-2 text-xl font-semibold text-slate-100">Do diagnóstico ao suporte</h2>
+                  </div>
+                  <span class="rounded-md border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs text-emerald-300 font-mono">Ativo</span>
+                </div>
+
+                <div class="mt-5 space-y-3">
+                  <div class="panel-step"><span>01</span><p>Mapeamento do problema, riscos e oportunidades.</p></div>
+                  <div class="panel-step"><span>02</span><p>Proposta técnica com escopo, prazo e prioridades.</p></div>
+                  <div class="panel-step"><span>03</span><p>Implantação acompanhada, testes e documentação.</p></div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3 mt-5">
+                  <div class="bg-green-400/5 border border-green-400/20 rounded-md p-3">
+                    <div class="text-[10px] text-green-400 uppercase tracking-wider">Foco</div>
+                    <div class="text-lg font-bold text-slate-100">Operação</div>
+                  </div>
+                  <div class="bg-indigo-400/5 border border-indigo-400/20 rounded-md p-3">
+                    <div class="text-[10px] text-indigo-400 uppercase tracking-wider">Entrega</div>
+                    <div class="text-lg font-bold text-slate-100">Sob medida</div>
+                  </div>
+                  <div class="bg-cyan-400/5 border border-cyan-400/20 rounded-md p-3">
+                    <div class="text-[10px] text-cyan-400 uppercase tracking-wider">Suporte</div>
+                    <div class="text-lg font-bold text-slate-100">Próximo</div>
+                  </div>
+                  <div class="bg-purple-400/5 border border-purple-400/20 rounded-md p-3">
+                    <div class="text-[10px] text-purple-400 uppercase tracking-wider">Gestão</div>
+                    <div class="text-lg font-bold text-slate-100">Clara</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute -bottom-5 -left-6 z-20 min-w-[150px] bg-[#0a0a0f] border border-white/10 rounded-md p-3 shadow-lg">
+              <div class="text-[10px] text-slate-500 font-mono tracking-wider">ATENDIMENTO</div>
+              <div class="text-lg font-bold text-slate-100">RJ e remoto</div>
+              <div class="text-xs text-green-400">Brasil inteiro</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="border-t border-white/5"></div>
+  </main>
+
+  <section id="solutions" class="py-24">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      
-      <div class="grid gap-12 items-center lg:grid-cols-2">
+      <div class="text-center max-w-xl mx-auto mb-16">
+        <div class="section-tag justify-center">SOLUÇÕES</div>
+        <h2 class="text-3xl font-bold text-slate-100 tracking-tight">
+          Resultados mensuráveis,
+          <span class="gradient-text">tecnologia sob medida</span>
+        </h2>
+        <p class="mt-4 text-slate-400 text-sm">
+          Construímos tecnologia alinhada ao seu negócio: redução de custo, aumento de receita e resiliência operacional.
+        </p>
+      </div>
+      <div id="services-container" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </div>
+  </section>
 
-        <!-- TEXTO -->
-        <div class="max-w-xl">
+  <div class="divider"></div>
 
-          <div class="pill mb-6">
-            // Empresas · Startups · Pequenos Negócios
-          </div>
-
-          <h1 class="text-4xl lg:text-5xl font-bold leading-tight tracking-tight text-white-50 mt-4">
-            Tecnologia que<br>
-            <span class="gradient-text">transforma</span><br>
-            negócios reais.
-          </h1>
-
-          <p class="mt-5 text-base text-white-500 leading-relaxed max-w-md">
-            Da infraestrutura em nuvem à segurança eletrônica avançada — soluções escaláveis que otimizam processos, protegem dados e garantem a continuidade do seu negócio.
+  <section id="products" class="py-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-12">
+        <div>
+          <div class="section-tag">PROJETOS & CASES</div>
+          <h2 class="text-2xl font-bold text-slate-100 tracking-tight">Soluções entregues.</h2>
+          <p class="mt-2 text-sm text-slate-400 max-w-md">
+            Projetos com foco em estabilidade, automação de processos e melhoria da experiência do cliente.
           </p>
+        </div>
+        <a href="#contact" class="mono text-sm text-indigo-400 flex items-center gap-2 hover:text-slate-300 transition">Ver portfólio completo →</a>
+      </div>
 
-          <!-- BOTÕES -->
-          <div class="flex flex-wrap gap-3 mt-8">
-            <a href="#solutions"
-              class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-3 rounded-md text-sm font-medium flex items-center gap-2 transition">
-              Nossas soluções
-              <i class="fas fa-arrow-right text-xs"></i>
-            </a>
-
-            <a href="#contact"
-              class="border border-white/10 text-white-300 hover:bg-white/5 px-5 py-3 rounded-md text-sm transition">
-              Fale com um consultor
-            </a>
-          </div>
-
-          <!-- STATUS -->
-          <div class="flex flex-wrap gap-6 mt-10 pt-8 border-t border-white/10 text-sm text-white-500">
-
-            <div class="flex items-center gap-2">
-              <div class="w-1.5 h-1.5 rounded-full bg-green-400 shadow-[0_0_8px_#4ade80]"></div>
-              <span class="font-mono text-xs">CI/CD ativo</span>
-            </div>
-
-            <div class="flex items-center gap-2">
-              <div class="w-1.5 h-1.5 rounded-full bg-indigo-400 shadow-[0_0_8px_#818cf8]"></div>
-              <span class="font-mono text-xs">Segurança certificada</span>
-            </div>
-
-            <div class="flex items-center gap-2">
-              <div class="w-1.5 h-1.5 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee]"></div>
-              <span class="font-mono text-xs">Cloud otimizada</span>
-            </div>
-
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="project-card">
+          <img src="images/ecommerce.png" alt="E-commerce" class="w-full h-48 object-cover rounded-t-xl" />
+          <div class="p-4">
+            <span class="pill text-[10px] mb-2 inline-block">E-COMMERCE</span>
+            <h4 class="text-sm font-semibold text-slate-100">Plataforma de E-commerce</h4>
+            <p class="text-sm text-slate-400 mt-1 leading-relaxed">Integração de canais, checkout otimizado e aumento de conversão.</p>
           </div>
         </div>
 
-        <!-- TERMINAL -->
-        <div class="relative">
-
-          <div class="relative z-10 bg-[#0a0a0f] border border-white/10 rounded-xl overflow-hidden shadow-xl">
-
-            <!-- TOP BAR -->
-            <div class="flex items-center gap-2 px-4 py-2 border-b border-white/5">
-              <div class="w-2.5 h-2.5 rounded-full bg-red-400"></div>
-              <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
-              <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
-              <span class="ml-2 text-[11px] text-white-500 font-mono">
-                endless@prod:~
-              </span>
-            </div>
-
-            <!-- BODY -->
-            <div class="p-4 text-sm font-mono text-white-300">
-
-              <div><span class="text-indigo-400">❯</span> ./deploy --env production</div>
-
-              <div class="mt-2">
-                ✓ Build concluído <span class="text-yellow-400">[2m 34s]</span>
-              </div>
-              <div>
-                ✓ Testes passando <span class="text-cyan-400">[142/142]</span>
-              </div>
-              <div>✓ Segurança validada</div>
-
-              <div class="mt-3">
-                <span class="text-indigo-400">❯</span> status --all
-              </div>
-
-              <!-- GRID STATUS -->
-              <div class="grid grid-cols-2 gap-3 mt-3">
-
-                <div class="bg-green-400/5 border border-green-400/20 rounded-md p-3">
-                  <div class="text-[10px] text-green-400 uppercase tracking-wider">Uptime</div>
-                  <div class="text-lg font-bold text-white-100">99.99%</div>
-                </div>
-
-                <div class="bg-indigo-400/5 border border-indigo-400/20 rounded-md p-3">
-                  <div class="text-[10px] text-indigo-400 uppercase tracking-wider">Latency</div>
-                  <div class="text-lg font-bold text-white-100">34ms</div>
-                </div>
-
-                <div class="bg-cyan-400/5 border border-cyan-400/20 rounded-md p-3">
-                  <div class="text-[10px] text-cyan-400 uppercase tracking-wider">Errors</div>
-                  <div class="text-lg font-bold text-white-100">0</div>
-                </div>
-
-                <div class="bg-purple-400/5 border border-purple-400/20 rounded-md p-3">
-                  <div class="text-[10px] text-purple-400 uppercase tracking-wider">Deploy #</div>
-                  <div class="text-lg font-bold text-white-100">172</div>
-                </div>
-
-              </div>
-
-              <div class="mt-4">
-                <span class="text-indigo-400">❯</span>
-                <span class="animate-pulse">_</span>
-              </div>
-
-            </div>
+        <div class="project-card">
+          <img src="images/automacao.jpg" alt="Automação" class="w-full h-48 object-cover rounded-t-xl" />
+          <div class="p-4">
+            <span class="pill text-[10px] mb-2 inline-block">AUTOMAÇÃO</span>
+            <h4 class="text-sm font-semibold text-slate-100">Automação de Processos</h4>
+            <p class="text-sm text-slate-400 mt-1 leading-relaxed">Automação de tarefas, fluxos internos e rotinas operacionais.</p>
           </div>
-
-          <!-- FLOATING CARD -->
-          <div class="absolute -bottom-5 -left-6 z-20 min-w-[130px] bg-[#0a0a0f] border border-white/10 rounded-md p-3 shadow-lg">
-            <div class="text-[10px] text-white-500 font-mono tracking-wider">
-              USUÁRIOS ATIVOS
-            </div>
-            <div class="text-xl font-bold text-white-100">
-              12.4k
-            </div>
-            <div class="text-xs text-green-400">
-              ↑ +18% este mês
-            </div>
-          </div>
-
         </div>
 
+        <div class="project-card">
+          <img src="images/app.jpg" alt="App Mobile" class="w-full h-48 object-cover rounded-t-xl" />
+          <div class="p-4">
+            <span class="pill text-[10px] mb-2 inline-block">MOBILE</span>
+            <h4 class="text-sm font-semibold text-slate-100">App Mobile</h4>
+            <p class="text-sm text-slate-400 mt-1 leading-relaxed">Arquitetura escalável com foco em performance, UX e manutenção.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <div class="border-t border-white/5"></div>
+  <div class="divider"></div>
 
-</main>
-
-    <!-- ───────────────────────── SOLUÇÕES ───────────────────────── -->
-    <section id="solutions" class="py-24">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-
-    <!-- HEADER -->
-    <div class="text-center max-w-xl mx-auto mb-16">
-      <div class="section-tag justify-center">SOLUÇÕES</div>
-
-      <h2 class="text-3xl font-bold text-white-100 tracking-tight">
-        Resultados mensuráveis,
-        <span class="gradient-text">tecnologia sob medida</span>
-      </h2>
-
-      <p class="mt-4 text-white-600 text-sm">
-        Construímos tecnologia alinhada ao seu negócio: redução de custo, aumento de receita e resiliência operacional.
-      </p>
-    </div>
-
-    <!-- GRID -->
-    <div id="services-container" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-
-
-    </div>
-
-      
-    </div>
-  
-</section>
-
-<div class="divider"></div>
-
-    <!-- ───────────────────────── PROJETOS ───────────────────────── -->
-    <!-- PROJETOS -->
-<section id="products" class="py-24">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-
-    <!-- HEADER -->
-    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-12">
-      <div>
-        <div class="section-tag">PROJETOS & CASES</div>
-
-        <h2 class="text-2xl font-bold text-white-100 tracking-tight">
-          Soluções entregues.
-        </h2>
-
-        <p class="mt-2 text-sm text-white-600 max-w-md">
-          Para clientes em fintech, varejo e saúde — com foco em velocidade e confiabilidade.
-        </p>
-      </div>
-
-      <a href="#contact"
-        class="mono text-sm text-indigo-400 flex items-center gap-2 hover:text-white-300 transition">
-        Ver portfólio completo →
-      </a>
-    </div>
-
-    <!-- GRID -->
-    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-
-      <!-- CARD -->
-      <div class="project-card">
-        <img src="images/ecommerce.jpg" alt="E-commerce" class="w-full h-48 object-cover rounded-t-xl" />
-
-        <div class="p-4">
-          <span class="pill text-[10px] mb-2 inline-block">E-COMMERCE</span>
-
-          <h4 class="text-sm font-semibold text-white-100">
-            Plataforma de E-commerce
-          </h4>
-
-          <p class="text-sm text-white-500 mt-1 leading-relaxed">
-            Integração de canais, checkout otimizado e aumento de conversão.
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="images/automacao.jpg" alt="Automação" class="w-full h-48 object-cover rounded-t-xl" />
-
-        <div class="p-4">
-          <span class="pill text-[10px] mb-2 inline-block">AUTOMAÇÃO</span>
-
-          <h4 class="text-sm font-semibold text-white-100">
-            Automação de Processos
-          </h4>
-
-          <p class="text-sm text-white-500 mt-1 leading-relaxed">
-            Automação de processos & tarefas com inteligência aplicada.
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="images/app.jpg" alt="App Mobile" class="w-full h-48 object-cover rounded-t-xl" />
-
-        <div class="p-4">
-          <span class="pill text-[10px] mb-2 inline-block">MOBILE</span>
-
-          <h4 class="text-sm font-semibold text-white-100">
-            App Mobile
-          </h4>
-
-          <p class="text-sm text-white-500 mt-1 leading-relaxed">
-            Arquitetura escalável com foco em performance e UX.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- VENDAS -->
-<section id="vendas" class="py-24 bg-white/5">
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-
-    <!-- HEADER -->
-    <div class="mb-12">
-      <div class="section-tag">VENDAS & EQUIPAMENTOS</div>
-
-      <h2 class="text-2xl font-bold text-white-100 tracking-tight">
-        Equipamentos com suporte especializado.
-      </h2>
-
-      <p class="mt-2 text-sm text-white-600">
-        Equipe dedicada para fornecer soluções e produtos nas melhores marcas.
-      </p>
-    </div>
-
-    <!-- GRID -->
-    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-
-      <div class="project-card">
-        <img src="images/switch.png" alt="TI" class="w-full h-48 object-cover rounded-t-xl" />
-
-        <div class="p-4">
-          <span class="pill text-[10px] mb-2 inline-block">T.I</span>
-
-          <h4 class="text-sm font-semibold text-white-100">
-            Equipamentos de TI
-          </h4>
-
-          <p class="text-sm text-white-500 mt-1 leading-relaxed">
-            Switches, cabos, computadores, roteadores, periféricos e outros equipamentos.
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="images/cam.jpg" alt="Segurança" class="w-full h-48 object-cover rounded-t-xl" />
-
-        <div class="p-4">
-          <span class="pill text-[10px] mb-2 inline-block">SEGURANÇA</span>
-
-          <h4 class="text-sm font-semibold text-white-100">
-            Segurança Eletrônica
-          </h4>
-
-          <p class="text-sm text-white-500 mt-1 leading-relaxed">
-            Câmeras, conectores, sistemas de automação e equipamentos de segurança.
-          </p>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <img src="images/diversos.png" alt="Outros" class="w-full h-48 object-cover rounded-t-xl" />
-
-        <div class="p-4">
-          <span class="pill text-[10px] mb-2 inline-block">OUTROS</span>
-
-          <h4 class="text-sm font-semibold text-white-100">
-            Licenças & Sistemas
-          </h4>
-
-          <p class="text-sm text-white-500 mt-1 leading-relaxed">
-            Licenças, sistemas e outros produtos relacionados a TI e segurança.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-    <!-- ───────────────────────── CONTACT ───────────────────────── -->
-    <section id="contact" class="relative overflow-hidden py-24">
-  
-  <!-- orb -->
-  <div class="orb orb-3"></div>
-
-  <div class="relative z-10 max-w-5xl mx-auto px-6 lg:px-10">
-
-    <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden">
-
-      <!-- gradient top line -->
-      <div class="h-[2px] bg-gradient-to-r from-indigo-600 via-purple-600 to-cyan-500"></div>
-
-      <div class="p-12 grid gap-12 lg:grid-cols-2 items-start">
-
-        <!-- LEFT -->
+  <section id="clients" class="py-20 clients-section">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-10">
         <div>
-          <div class="section-tag">CONTATO</div>
-
-          <h3 class="mt-4 text-2xl font-bold text-white-100 leading-tight tracking-tight">
-            Vamos transformar<br>seu negócio?
-          </h3>
-
-          <p class="mt-4 text-sm text-white-500 leading-relaxed">
-            Agende uma conversa com nossos especialistas. Entendimento rápido, proposta objetiva e roadmap claro.
+          <div class="section-tag">CLIENTES</div>
+          <h2 class="text-2xl font-bold text-slate-100 tracking-tight">Empresas que confiam na Endless.</h2>
+          <p class="mt-2 text-sm text-slate-400 max-w-xl">
+            Adicione aqui as logos dos seus clientes para reforçar credibilidade. Basta substituir os arquivos indicados dentro da pasta <span class="mono">images</span>.
           </p>
-
-          <!-- benefícios -->
-          <div class="mt-8 flex flex-col gap-4">
-
-            <div class="flex items-center gap-3">
-              <div class="w-8 h-8 flex items-center justify-center rounded-lg bg-emerald-400/10 border border-emerald-400/20">
-                <i class="fas fa-check text-emerald-400 text-xs"></i>
-              </div>
-              <span class="text-sm text-white-400">
-                Diagnóstico rápido <span class="text-emerald-400">(grátis)</span>
-              </span>
-            </div>
-
-            <div class="flex items-center gap-3">
-              <div class="w-8 h-8 flex items-center justify-center rounded-lg bg-indigo-500/10 border border-indigo-500/20">
-                <i class="fas fa-check text-indigo-400 text-xs"></i>
-              </div>
-              <span class="text-sm text-white-400">
-                Proposta técnica e comercial
-              </span>
-            </div>
-
-            <div class="flex items-center gap-3">
-              <div class="w-8 h-8 flex items-center justify-center rounded-lg bg-cyan-400/10 border border-cyan-400/20">
-                <i class="fas fa-check text-cyan-400 text-xs"></i>
-              </div>
-              <span class="text-sm text-white-400">
-                Roadmap de 90 dias
-              </span>
-            </div>
-
-          </div>
-
-          <!-- contato direto -->
-          <div class="mt-10 pt-7 border-t border-white/10">
-            <p class="text-xs text-white-600">Ou fale diretamente pelo</p>
-
-            <a href="https://api.whatsapp.com/send?phone=5521980865825"
-               class="mt-2 inline-flex items-center gap-2 text-emerald-400 font-semibold text-sm">
-              <i class="fab fa-whatsapp text-base"></i>
-              +55 21 98086-5825
-            </a>
-
-            <div class="mt-1">
-              <a href="mailto:endlesstecnologia@gmail.com"
-                 class="text-xs text-white-600 hover:text-white-400 transition">
-                endlesstecnologia@gmail.com
-              </a>
-            </div>
-          </div>
         </div>
-
-        <!-- FORM -->
-        <form onsubmit="enviarWhatsapp(event)" class="flex flex-col gap-4">
-
-          <div class="form-field">
-            <label>// NOME</label>
-            <input name="name" required placeholder="Seu nome completo" />
-          </div>
-
-          <div class="form-field">
-            <label>// E-MAIL</label>
-            <input name="email" type="email" required placeholder="seu@empresa.com" />
-          </div>
-
-          <div class="form-field">
-            <label>// EMPRESA / SITE</label>
-            <input name="company" placeholder="Nome da empresa ou URL" />
-          </div>
-
-          <div class="form-field">
-            <label>// DESCRIÇÃO</label>
-            <textarea name="message" rows="4" placeholder="O que você precisa? (1-2 linhas)"></textarea>
-          </div>
-
-          <button type="submit"
-                  class="btn-primary mt-2 flex justify-center items-center gap-2 py-3 px-6">
-            Solicitar diagnóstico gratuito
-            <i class="fas fa-arrow-right text-xs"></i>
-          </button>
-
-        </form>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-  <!-- ───────────────────────── FOOTER ───────────────────────── -->
-  <footer class="py-12">
-
-  <div class="divider mb-12"></div>
-
-  <div class="max-w-7xl mx-auto px-6 lg:px-10">
-
-    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
-
-      <!-- BRAND -->
-      <div>
-        <a href="#" class="flex items-center gap-3">
-          <img src="images/endless.png" alt="logo"
-               class="h-9 w-9 rounded-lg object-cover" />
-          <div>
-            <div class="text-sm font-bold text-white-100">
-              Endless Technologies
-            </div>
-            <div class="mono text-[10px] text-white-700 tracking-widest">
-              CNPJ: 57.316.183/0001-76
-            </div>
-          </div>
+        <a href="#contact" class="hidden sm:inline-flex border border-white/10 text-slate-300 hover:bg-white/5 px-4 py-2 rounded-md text-sm transition">
+          Quero ser atendido
         </a>
-
-        <p class="mt-4 text-sm text-white-700 leading-relaxed max-w-xs">
-          Construímos produtos digitais robustos, seguros e escaláveis — do MVP ao produto em produção.
-        </p>
       </div>
 
-      <!-- EMPRESA -->
-      <div>
-        <div class="mono text-[11px] text-white-500 tracking-widest mb-4">
-          EMPRESA
+      <div class="client-logo-grid">
+        <div class="client-logo-card">
+          <img src="images/logoagil.png" alt="Logo do cliente 01" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="client-logo-placeholder">Ágil Beneficios</div>
+        </div>
+        <div class="client-logo-card">
+          <img src="images/logoandre.png" alt="Logo do cliente 02" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="client-logo-placeholder">Fagundes Rastreamento</div>
+        </div>
+        <div class="client-logo-card">
+          <img src="images/logocolorauta.png" alt="Logo do cliente 03" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="client-logo-placeholder">Colorauta</div>
+        </div>
+        <div class="client-logo-card">
+          <div class="client-logo-placeholder" style="display: flex;">Cliente 04</div>
+        </div>
+        <div class="client-logo-card">
+          <div class="client-logo-placeholder" style="display: flex;">Cliente 05</div>
+        </div>
+        <div class="client-logo-card">
+          <div class="client-logo-placeholder" style="display: flex;">Cliente 06</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="vendas" class="py-24 bg-white/5">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="mb-12">
+        <div class="section-tag">VENDAS & EQUIPAMENTOS</div>
+        <h2 class="text-2xl font-bold text-slate-100 tracking-tight">Equipamentos com suporte especializado.</h2>
+        <p class="mt-2 text-sm text-slate-400">Equipe dedicada para fornecer soluções e produtos nas melhores marcas.</p>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="project-card">
+          <img src="images/switch.png" alt="Equipamentos de TI" class="w-full h-48 object-cover rounded-t-xl" />
+          <div class="p-4">
+            <span class="pill text-[10px] mb-2 inline-block">T.I</span>
+            <h4 class="text-sm font-semibold text-slate-100">Equipamentos de TI</h4>
+            <p class="text-sm text-slate-400 mt-1 leading-relaxed">Switches, cabos, computadores, roteadores, periféricos e outros equipamentos.</p>
+          </div>
         </div>
 
-        <ul class="flex flex-col gap-2">
-          <li>
-            <a href="#solutions" class="text-sm text-white-600 hover:text-white-400 transition">
-              Soluções
-            </a>
-          </li>
-          <li>
-            <a href="#products" class="text-sm text-white-600 hover:text-white-400 transition">
-              Projetos
-            </a>
-          </li>
-          <li>
-            <a href="#vendas" class="text-sm text-white-600 hover:text-white-400 transition">
-              Equipamentos
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <!-- CONTATO -->
-      <div>
-        <div class="mono text-[11px] text-white-500 tracking-widest mb-4">
-          CONTATO
+        <div class="project-card">
+          <img src="images/cftv.png" alt="Segurança eletrônica" class="w-full h-48 object-cover rounded-t-xl" />
+          <div class="p-4">
+            <span class="pill text-[10px] mb-2 inline-block">SEGURANÇA</span>
+            <h4 class="text-sm font-semibold text-slate-100">Segurança Eletrônica</h4>
+            <p class="text-sm text-slate-400 mt-1 leading-relaxed">Câmeras, conectores, sistemas de automação e equipamentos de segurança.</p>
+          </div>
         </div>
 
-        <ul class="flex flex-col gap-2">
-          <li>
-            <a href="mailto:contato@endless.com"
-               class="text-sm text-white-600 hover:text-white-400 transition">
-              contato@endless.com
-            </a>
-          </li>
-          <li>
-            <a href="https://api.whatsapp.com/send?phone=5521986473364"
-               class="text-sm text-white-600 hover:text-white-400 transition">
-              +55 21 98647-3364
-            </a>
-          </li>
-          <li>
-            <a href="https://www.instagram.com/endlesstecno/"
-               class="inline-flex items-center gap-2 text-sm text-white-600 hover:text-white-400 transition">
-              <i class="fab fa-instagram"></i>
-              @endlesstecno
-            </a>
-          </li>
-        </ul>
+        <div class="project-card">
+          <img src="images/diversos.png" alt="Licenças e sistemas" class="w-full h-48 object-cover rounded-t-xl" />
+          <div class="p-4">
+            <span class="pill text-[10px] mb-2 inline-block">OUTROS</span>
+            <h4 class="text-sm font-semibold text-slate-100">Licenças & Sistemas</h4>
+            <p class="text-sm text-slate-400 mt-1 leading-relaxed">Licenças, sistemas e outros produtos relacionados a TI e segurança.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="contact" class="relative overflow-hidden py-24">
+    <div class="orb orb-3"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-6 lg:px-10">
+      <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden">
+        <div class="h-[2px] bg-gradient-to-r from-indigo-600 via-purple-600 to-cyan-500"></div>
+
+        <div class="p-8 lg:p-12 grid gap-12 lg:grid-cols-2 items-start">
+          <div>
+            <div class="section-tag">CONTATO</div>
+            <h3 class="mt-4 text-2xl font-bold text-slate-100 leading-tight tracking-tight">Vamos transformar<br>seu negócio?</h3>
+            <p class="mt-4 text-sm text-slate-400 leading-relaxed">
+              Agende uma conversa com nossos especialistas. Entendimento rápido, proposta objetiva e próximos passos claros.
+            </p>
+
+            <div class="mt-8 flex flex-col gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 flex items-center justify-center rounded-lg bg-emerald-400/10 border border-emerald-400/20">
+                  <i class="fas fa-check text-emerald-400 text-xs"></i>
+                </div>
+                <span class="text-sm text-slate-300">Diagnóstico rápido <span class="text-emerald-400">(grátis)</span></span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 flex items-center justify-center rounded-lg bg-indigo-500/10 border border-indigo-500/20">
+                  <i class="fas fa-check text-indigo-400 text-xs"></i>
+                </div>
+                <span class="text-sm text-slate-300">Proposta técnica e comercial</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 flex items-center justify-center rounded-lg bg-cyan-400/10 border border-cyan-400/20">
+                  <i class="fas fa-check text-cyan-400 text-xs"></i>
+                </div>
+                <span class="text-sm text-slate-300">Plano de implantação claro</span>
+              </div>
+            </div>
+
+            <div class="mt-10 pt-7 border-t border-white/10">
+              <p class="text-xs text-slate-500">Ou fale diretamente pelo</p>
+              <a href="https://api.whatsapp.com/send?phone=5521980865825" class="mt-2 inline-flex items-center gap-2 text-emerald-400 font-semibold text-sm">
+                <i class="fab fa-whatsapp text-base"></i>
+                +55 21 98086-5825
+              </a>
+              <div class="mt-1">
+                <a href="mailto:endlesstecnologia@gmail.com" class="text-xs text-slate-500 hover:text-slate-300 transition">endlesstecnologia@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <form onsubmit="enviarWhatsapp(event)" class="flex flex-col gap-4">
+            <div class="form-field">
+              <label>// NOME</label>
+              <input name="name" required placeholder="Seu nome completo" />
+            </div>
+            <div class="form-field">
+              <label>// E-MAIL</label>
+              <input name="email" type="email" required placeholder="seu@empresa.com" />
+            </div>
+            <div class="form-field">
+              <label>// EMPRESA / SITE</label>
+              <input name="company" placeholder="Nome da empresa ou URL" />
+            </div>
+            <div class="form-field">
+              <label>// DESCRIÇÃO</label>
+              <textarea name="message" rows="4" placeholder="O que você precisa? (1-2 linhas)"></textarea>
+            </div>
+            <button type="submit" class="btn-primary mt-2 flex justify-center items-center gap-2 py-3 px-6">
+              Solicitar diagnóstico gratuito
+              <i class="fas fa-arrow-right text-xs"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-12">
+    <div class="divider mb-12"></div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+        <div>
+          <a href="#" class="flex items-center gap-3">
+            <img src="images/endless.png" alt="Endless logo" class="h-9 w-9 rounded-lg object-cover" />
+            <div>
+              <div class="text-sm font-bold text-slate-100">Endless Technologies</div>
+              <div class="mono text-[10px] text-slate-600 tracking-widest">CNPJ: 57.316.183/0001-76</div>
+            </div>
+          </a>
+          <p class="mt-4 text-sm text-slate-500 leading-relaxed max-w-xs">
+            Construímos produtos digitais robustos, seguros e escaláveis, do MVP ao produto em produção.
+          </p>
+        </div>
+
+        <div>
+          <div class="mono text-[11px] text-slate-500 tracking-widest mb-4">EMPRESA</div>
+          <ul class="flex flex-col gap-2">
+            <li><a href="#solutions" class="text-sm text-slate-500 hover:text-slate-300 transition">Soluções</a></li>
+            <li><a href="#products" class="text-sm text-slate-500 hover:text-slate-300 transition">Projetos</a></li>
+            <li><a href="#clients" class="text-sm text-slate-500 hover:text-slate-300 transition">Clientes</a></li>
+            <li><a href="#vendas" class="text-sm text-slate-500 hover:text-slate-300 transition">Equipamentos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="mono text-[11px] text-slate-500 tracking-widest mb-4">CONTATO</div>
+          <ul class="flex flex-col gap-2">
+            <li><a href="mailto:endlesstecnologia@gmail.com" class="text-sm text-slate-500 hover:text-slate-300 transition">endlesstecnologia@gmail.com</a></li>
+            <li><a href="https://api.whatsapp.com/send?phone=5521980865825" class="text-sm text-slate-500 hover:text-slate-300 transition">+55 21 98086-5825</a></li>
+            <li>
+              <a href="https://www.instagram.com/endlesstecno/" class="inline-flex items-center gap-2 text-sm text-slate-500 hover:text-slate-300 transition">
+                <i class="fab fa-instagram"></i>
+                @endlesstecno
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
 
-    </div>
-
-    <!-- BOTTOM -->
-    <div class="mt-10 pt-6 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-3">
-
-      <span class="mono text-[11px] text-white-800">
-        &copy; <span id="year"></span> Endless Technologies Ltda. Todos os direitos reservados.
-      </span>
-
-      <div class="flex items-center gap-2">
-        <div class="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_6px_#4ade80]"></div>
-        <span class="mono text-[11px] text-white-800">
-          Sistemas operacionais
-        </span>
+      <div class="mt-10 pt-6 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-3">
+        <span class="mono text-[11px] text-slate-600">&copy; <span id="year"></span> Endless Technologies Ltda. Todos os direitos reservados.</span>
+        <div class="flex items-center gap-2">
+          <div class="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_6px_#4ade80]"></div>
+          <span class="mono text-[11px] text-slate-600">Sistemas operacionais</span>
+        </div>
       </div>
-
     </div>
-
-  </div>
-</footer>
+  </footer>
 
   <script src="main.js"></script>
-
 </body>
 </html>
